@@ -1,0 +1,502 @@
+patient_id,gender,age,department,treatment,post_treatment_plan,admission_date,discharge_date,recovery_days,billing_amount,readmitted
+P1000,Male,78.0,Cardiology,Chemotherapy,B,2/13/2025 17:48,2/26/2025,13.0,19683.02,No
+P1001,Female,38.0,Oncology,MRI Scan,B,4/1/2025,4/20/2025,19.0,33333.06,No
+P1002,Male,49.0,Oncology,Angioplasty,B,7/6/2025,7/20/2025,14.0,74471.18,No
+P1003,Male,40.0,Oncology,Chemotherapy,B,3/10/2025,3/22/2025,12.0,26405.63,No
+P1004,Male,50.0,Orthopedics,Knee Replacement,B,3/21/2025,4/4/2025,14.0,58494.14,No
+P1005,Female,20.0,General Surgery,Angioplasty,B,1/30/2025,2/12/2025,13.0,90320.4,Yes
+P1006,Male,35.0,General Surgery,Chemotherapy,B,5/15/2025,6/1/2025,17.0,37680.04,No
+P1007,Male,42.0,Cardiology,Knee Replacement,A,3/3/2025,3/17/2025,14.0,77315.73,No
+P1008,Male,59.0,Cardiology,Angioplasty,A,4/15/2025,4/27/2025,12.0,43363.91,No
+P1009,Female,48.0,Oncology,Angioplasty,A,7/26/2025,8/7/2025,12.0,80435.46,No
+P1010,Male,71.0,Cardiology,Chemotherapy,A,5/8/2025,5/13/2025,5.0,47799.12,No
+P1011,Male,75.0,Orthopedics,Appendectomy,A,4/1/2025,4/15/2025,14.0,83827.78,No
+P1012,Male,20.0,General Surgery,Angioplasty,B,4/6/2025,4/21/2025,15.0,21240.03,Yes
+P1013,Male,57.0,Oncology,Angioplasty,B,6/8/2025,6/17/2025,9.0,26139.31,No
+P1014,Female,63.0,Cardiology,Knee Replacement,B,3/12/2025,3/20/2025,8.0,55345.42,No
+P1015,Male,41.0,Orthopedics,MRI Scan,B,3/12/2025,3/18/2025,6.0,91455.91,No
+P1016,Female,67.0,Orthopedics,Chemotherapy,B,4/6/2025,4/18/2025,12.0,87809.99,Yes
+P1017,Female,49.0,Cardiology,Chemotherapy,B,6/23/2025,6/30/2025,7.0,76914.94,No
+P1018,Female,64.0,General Surgery,Appendectomy,B,3/20/2025,3/28/2025,8.0,62273.62,No
+P1019,Male,39.0,Cardiology,Appendectomy,A,6/19/2025,7/5/2025,16.0,82827.57,No
+P1020,Female,40.0,Oncology,Chemotherapy,A,3/9/2025,3/20/2025,11.0,58142.63,No
+P1021,Male,19.0,Cardiology,Appendectomy,A,3/13/2025,3/27/2025,14.0,89558.47,No
+P1022,Female,44.0,Orthopedics,Knee Replacement,A,7/5/2025,7/18/2025,13.0,27589.77,No
+P1023,Female,59.0,Cardiology,Chemotherapy,B,6/26/2025,7/2/2025,6.0,52455.03,No
+P1024,Female,19.0,General Surgery,Appendectomy,B,6/16/2025,6/23/2025,7.0,39128.81,No
+P1025,Female,43.0,Neurology,Chemotherapy,B,6/4/2025,6/12/2025,8.0,73112.9,No
+P1026,Female,34.0,Cardiology,MRI Scan,A,2/26/2025,3/12/2025,14.0,35155.84,No
+P1027,Female,57.0,General Surgery,Angioplasty,B,5/18/2025,5/23/2025,5.0,55897.39,Yes
+P1028,Female,50.0,General Surgery,Chemotherapy,B,7/3/2025,7/14/2025,11.0,82020.84,No
+P1029,Female,26.0,Orthopedics,Angioplasty,B,6/11/2025,6/17/2025,6.0,65355.79,No
+P1030,Male,60.0,General Surgery,Appendectomy,A,6/1/2025,6/10/2025,9.0,58792.17,No
+P1031,Male,71.0,General Surgery,Angioplasty,B,7/11/2025,7/30/2025,19.0,61947.85,No
+P1032,Female,65.0,General Surgery,Chemotherapy,A,4/10/2025,4/15/2025,5.0,29383.28,No
+P1033,Female,56.0,General Surgery,MRI Scan,A,5/1/2025,5/8/2025,7.0,46315.73,No
+P1034,Female,46.0,Oncology,Appendectomy,A,3/21/2025,4/6/2025,16.0,90382.94,No
+P1035,Male,59.0,Oncology,Chemotherapy,A,6/2/2025,6/8/2025,6.0,18382.05,No
+P1036,Female,72.0,Orthopedics,Appendectomy,B,2/19/2025,2/24/2025,5.0,19962.77,No
+P1037,Male,43.0,Cardiology,Knee Replacement,A,2/13/2025,2/24/2025,11.0,43791.8,No
+P1038,Male,52.0,General Surgery,Angioplasty,A,6/17/2025,6/26/2025,9.0,95220.94,No
+P1039,Male,67.0,Cardiology,Knee Replacement,B,2/26/2025,3/3/2025,5.0,87899.59,No
+P1040,Male,42.0,Cardiology,Chemotherapy,B,5/26/2025,6/5/2025,10.0,48472.31,No
+P1041,Male,41.0,Orthopedics,MRI Scan,A,2/26/2025,3/7/2025,9.0,40822.0,No
+P1042,Female,30.0,General Surgery,Appendectomy,B,6/30/2025,7/19/2025,19.0,66495.61,No
+P1043,Female,77.0,General Surgery,Angioplasty,A,1/31/2025,2/7/2025,7.0,33934.35,No
+P1044,Female,75.0,Neurology,Appendectomy,A,3/6/2025,3/22/2025,16.0,19771.16,Yes
+P1045,Female,24.0,Cardiology,Chemotherapy,A,3/4/2025,3/15/2025,11.0,94906.14,Yes
+P1046,Female,74.0,Cardiology,Appendectomy,A,7/2/2025,7/17/2025,15.0,66288.41,Yes
+P1047,Male,53.0,Oncology,Angioplasty,B,3/9/2025,3/23/2025,14.0,43187.9,No
+P1048,Female,62.0,Neurology,Chemotherapy,A,2/25/2025,3/10/2025,13.0,32807.34,No
+P1049,Female,37.0,Oncology,Appendectomy,B,2/17/2025,3/7/2025,18.0,54128.94,No
+P1050,Male,18.0,Oncology,MRI Scan,B,2/16/2025,3/5/2025,17.0,11949.35,No
+P1051,Female,25.0,Oncology,Chemotherapy,B,3/17/2025,4/3/2025,17.0,78250.84,No
+P1052,Male,63.0,Orthopedics,Chemotherapy,B,7/14/2025,7/27/2025,13.0,38957.43,No
+P1053,Female,33.0,Orthopedics,MRI Scan,A,5/28/2025,6/15/2025,18.0,89662.79,No
+P1054,Male,31.0,Oncology,Knee Replacement,B,6/12/2025,6/25/2025,13.0,42031.74,No
+P1055,Female,29.0,Neurology,Angioplasty,A,3/6/2025,3/12/2025,6.0,80260.29,No
+P1056,Female,68.0,Cardiology,Knee Replacement,B,2/28/2025,3/7/2025,7.0,35459.75,No
+P1057,Male,40.0,Neurology,Appendectomy,B,2/6/2025,2/17/2025,11.0,99771.96,No
+P1058,Male,32.0,General Surgery,MRI Scan,A,5/13/2025,5/22/2025,9.0,14944.72,No
+P1059,Male,45.0,Orthopedics,Knee Replacement,A,4/20/2025,4/26/2025,6.0,50344.37,No
+P1060,Male,51.0,Cardiology,Chemotherapy,A,2/15/2025,2/22/2025,7.0,82232.31,No
+P1061,Male,19.0,Cardiology,Appendectomy,B,3/22/2025,4/5/2025,14.0,45752.52,No
+P1062,Male,49.0,General Surgery,Appendectomy,B,4/1/2025,4/11/2025,10.0,15368.38,No
+P1063,Male,40.0,General Surgery,Knee Replacement,A,5/31/2025,6/17/2025,17.0,23161.25,No
+P1064,Male,39.0,Oncology,Knee Replacement,A,2/12/2025,2/23/2025,11.0,76567.72,Yes
+P1065,Female,68.0,Orthopedics,MRI Scan,A,4/13/2025,4/26/2025,13.0,30953.25,Yes
+P1066,Female,42.0,Orthopedics,Angioplasty,A,3/6/2025,3/11/2025,5.0,16661.26,No
+P1067,Male,75.0,Neurology,Knee Replacement,B,2/8/2025,2/23/2025,15.0,19974.29,No
+P1068,Female,79.0,Oncology,Knee Replacement,A,6/9/2025,6/20/2025,11.0,10051.65,Yes
+P1069,Female,78.0,Oncology,Chemotherapy,A,5/7/2025,5/19/2025,12.0,59654.1,No
+P1070,Female,39.0,Oncology,Appendectomy,A,3/1/2025,3/17/2025,16.0,15111.9,No
+P1071,Female,75.0,Oncology,Angioplasty,A,5/24/2025,6/11/2025,18.0,38336.78,Yes
+P1072,Male,75.0,Orthopedics,Chemotherapy,B,5/8/2025,5/15/2025,7.0,93077.94,No
+P1073,Female,39.0,Orthopedics,MRI Scan,A,6/11/2025,6/19/2025,8.0,57975.38,No
+P1074,Male,66.0,Oncology,MRI Scan,B,7/5/2025,7/19/2025,14.0,24943.37,No
+P1075,Female,69.0,Neurology,Knee Replacement,A,5/8/2025,5/18/2025,10.0,32583.98,Yes
+P1076,Female,59.0,Cardiology,Knee Replacement,A,2/13/2025,2/27/2025,14.0,72130.97,No
+P1077,Female,23.0,Cardiology,MRI Scan,B,4/5/2025,4/16/2025,11.0,41177.7,No
+P1078,Male,32.0,Neurology,Knee Replacement,A,3/6/2025,3/23/2025,17.0,12343.62,No
+P1079,Female,71.0,Oncology,Angioplasty,B,2/2/2025,2/20/2025,18.0,68081.64,Yes
+P1080,Male,60.0,Orthopedics,Knee Replacement,B,6/26/2025,7/4/2025,8.0,78382.89,No
+P1081,Female,77.0,Cardiology,Appendectomy,A,2/2/2025,2/14/2025,12.0,17450.26,Yes
+P1082,Male,54.0,General Surgery,Knee Replacement,B,4/12/2025,4/21/2025,9.0,62911.39,No
+P1083,Female,50.0,General Surgery,Chemotherapy,B,3/14/2025,3/19/2025,5.0,29665.93,No
+P1084,Male,25.0,Neurology,Angioplasty,B,6/5/2025,6/13/2025,8.0,17073.12,No
+P1085,Male,70.0,Oncology,Chemotherapy,B,3/23/2025,3/30/2025,7.0,44745.2,No
+P1086,Female,77.0,Cardiology,Chemotherapy,B,3/3/2025,3/16/2025,13.0,18212.96,No
+P1087,Male,61.0,Oncology,Appendectomy,B,7/16/2025,7/28/2025,12.0,40438.97,No
+P1088,Female,61.0,Cardiology,Angioplasty,B,6/2/2025,6/7/2025,5.0,90879.58,No
+P1089,Female,22.0,Neurology,Angioplasty,B,7/9/2025,7/24/2025,15.0,82278.78,No
+P1090,Female,56.0,Neurology,Angioplasty,A,3/19/2025,3/29/2025,10.0,82877.45,No
+P1091,Female,21.0,General Surgery,Angioplasty,A,2/4/2025,2/17/2025,13.0,99995.37,No
+P1092,Female,23.0,Oncology,Angioplasty,B,3/31/2025,4/11/2025,11.0,42498.38,No
+P1093,Female,62.0,General Surgery,Appendectomy,A,4/28/2025,5/6/2025,8.0,79304.68,No
+P1094,Female,49.0,Oncology,Knee Replacement,B,5/28/2025,6/14/2025,17.0,11036.22,No
+P1095,Female,69.0,General Surgery,Chemotherapy,B,4/25/2025,4/30/2025,5.0,81739.69,Yes
+P1096,Female,47.0,Orthopedics,Angioplasty,A,2/9/2025,2/25/2025,16.0,23894.58,No
+P1097,Female,64.0,Orthopedics,Knee Replacement,B,6/22/2025,6/28/2025,6.0,93752.63,No
+P1098,Female,52.0,Orthopedics,Knee Replacement,B,2/9/2025,2/25/2025,16.0,30047.66,No
+P1099,Male,72.0,Orthopedics,Chemotherapy,B,6/1/2025,6/10/2025,9.0,25090.2,Yes
+P1100,Male,57.0,Cardiology,Appendectomy,B,4/10/2025,4/26/2025,16.0,21372.94,No
+P1101,Female,69.0,Orthopedics,MRI Scan,A,5/10/2025,5/25/2025,15.0,66408.92,No
+P1102,Female,33.0,Neurology,MRI Scan,B,7/12/2025,7/21/2025,9.0,34453.97,No
+P1103,Female,30.0,Neurology,Knee Replacement,B,2/21/2025,3/5/2025,12.0,82768.88,No
+P1104,Female,67.0,Cardiology,Chemotherapy,B,2/21/2025,3/3/2025,10.0,69012.16,Yes
+P1105,Female,77.0,Orthopedics,MRI Scan,A,7/14/2025,7/26/2025,12.0,86261.86,No
+P1106,Female,59.0,Orthopedics,Knee Replacement,B,6/6/2025,6/12/2025,6.0,15374.12,No
+P1107,Female,47.0,Orthopedics,Appendectomy,A,6/25/2025,7/2/2025,7.0,35067.49,Yes
+P1108,Female,36.0,General Surgery,MRI Scan,A,7/5/2025,7/15/2025,10.0,11251.25,No
+P1109,Male,34.0,Oncology,Knee Replacement,B,5/1/2025,5/17/2025,16.0,50675.48,No
+P1110,Female,73.0,General Surgery,Knee Replacement,B,3/4/2025,3/21/2025,17.0,22790.56,No
+P1111,Male,36.0,Oncology,Angioplasty,A,5/9/2025,5/23/2025,14.0,58298.56,No
+P1112,Female,45.0,Orthopedics,Appendectomy,B,6/9/2025,6/16/2025,7.0,20902.5,No
+P1113,Female,75.0,Orthopedics,Angioplasty,A,2/2/2025,2/12/2025,10.0,72175.59,No
+P1114,Male,72.0,General Surgery,Chemotherapy,A,3/22/2025,4/1/2025,10.0,16185.12,No
+P1115,Female,43.0,General Surgery,Angioplasty,B,1/30/2025,2/5/2025,6.0,79213.18,No
+P1116,Male,54.0,Oncology,Angioplasty,B,7/2/2025,7/13/2025,11.0,96752.32,No
+P1117,Female,43.0,Neurology,MRI Scan,A,7/21/2025,8/6/2025,16.0,61263.38,Yes
+P1118,Female,70.0,Oncology,Knee Replacement,A,2/21/2025,2/27/2025,6.0,83494.55,Yes
+P1119,Male,79.0,General Surgery,Appendectomy,A,6/21/2025,7/1/2025,10.0,24032.2,No
+P1120,Female,40.0,General Surgery,Angioplasty,A,3/14/2025,3/19/2025,5.0,97700.81,No
+P1121,Male,26.0,Cardiology,Appendectomy,B,3/12/2025,3/19/2025,7.0,95111.78,No
+P1122,Female,29.0,General Surgery,Angioplasty,B,4/28/2025,5/4/2025,6.0,11731.21,No
+P1123,Male,70.0,Cardiology,Chemotherapy,B,1/29/2025,2/9/2025,11.0,75406.21,No
+P1124,Male,18.0,Neurology,Angioplasty,B,4/6/2025,4/24/2025,18.0,67762.43,No
+P1125,Female,75.0,Oncology,MRI Scan,B,3/15/2025,3/23/2025,8.0,40005.75,No
+P1126,Female,75.0,Oncology,Knee Replacement,A,4/25/2025,5/7/2025,12.0,64414.84,No
+P1127,Male,18.0,Cardiology,Chemotherapy,B,3/31/2025,4/10/2025,10.0,73497.1,No
+P1128,Female,64.0,Oncology,Angioplasty,B,3/26/2025,4/11/2025,16.0,43817.31,No
+P1129,Female,51.0,General Surgery,Appendectomy,B,3/29/2025,4/12/2025,14.0,97714.24,No
+P1130,Female,49.0,Orthopedics,Chemotherapy,B,7/2/2025,7/10/2025,8.0,65684.48,No
+P1131,Male,79.0,Cardiology,Chemotherapy,B,3/5/2025,3/14/2025,9.0,17422.09,No
+P1132,Male,71.0,Oncology,Angioplasty,A,7/24/2025,8/10/2025,17.0,74600.82,No
+P1133,Male,65.0,Cardiology,Chemotherapy,A,5/2/2025,5/19/2025,17.0,43916.97,No
+P1134,Male,42.0,Cardiology,Appendectomy,A,5/15/2025,6/3/2025,19.0,55334.02,No
+P1135,Male,57.0,Orthopedics,Chemotherapy,B,6/2/2025,6/21/2025,19.0,44142.31,No
+P1136,Male,62.0,General Surgery,Appendectomy,A,1/31/2025,2/13/2025,13.0,32513.37,No
+P1137,Male,70.0,Cardiology,Angioplasty,A,6/6/2025,6/17/2025,11.0,43123.28,No
+P1138,Male,18.0,Oncology,Knee Replacement,B,2/10/2025,2/24/2025,14.0,98071.99,No
+P1139,Male,33.0,Neurology,Chemotherapy,B,5/13/2025,5/31/2025,18.0,47635.45,No
+P1140,Female,78.0,Cardiology,Knee Replacement,B,2/8/2025,2/26/2025,18.0,63766.65,No
+P1141,Male,56.0,Cardiology,Appendectomy,A,3/19/2025,4/1/2025,13.0,94057.29,No
+P1142,Female,22.0,Orthopedics,Chemotherapy,A,4/28/2025,5/9/2025,11.0,15342.81,No
+P1143,Female,39.0,General Surgery,MRI Scan,B,5/23/2025,6/8/2025,16.0,83814.28,No
+P1144,Female,46.0,Neurology,Knee Replacement,B,4/25/2025,4/30/2025,5.0,65205.24,No
+P1145,Male,72.0,Oncology,Chemotherapy,A,5/31/2025,6/16/2025,16.0,47231.04,No
+P1146,Male,20.0,Neurology,Knee Replacement,A,6/14/2025,6/26/2025,12.0,21479.69,No
+P1147,Male,29.0,Oncology,Chemotherapy,B,7/13/2025,7/21/2025,8.0,85917.13,No
+P1148,Male,43.0,General Surgery,Angioplasty,B,2/3/2025,2/10/2025,7.0,52355.33,No
+P1149,Female,33.0,Oncology,Knee Replacement,A,3/2/2025,3/20/2025,18.0,66826.06,No
+P1150,Male,68.0,Orthopedics,MRI Scan,B,2/15/2025,3/4/2025,17.0,98280.02,No
+P1151,Male,54.0,Orthopedics,MRI Scan,A,2/3/2025,2/14/2025,11.0,87130.61,No
+P1152,Male,39.0,Orthopedics,Appendectomy,A,7/5/2025,7/21/2025,16.0,24583.19,No
+P1153,Male,74.0,Orthopedics,Chemotherapy,A,5/20/2025,5/27/2025,7.0,62370.35,No
+P1154,Male,46.0,Neurology,Knee Replacement,A,3/13/2025,3/25/2025,12.0,93967.5,No
+P1155,Female,31.0,General Surgery,Appendectomy,B,4/17/2025,4/27/2025,10.0,88915.16,No
+P1156,Male,45.0,Oncology,Knee Replacement,B,2/13/2025,2/22/2025,9.0,28773.48,Yes
+P1157,Female,22.0,Oncology,Chemotherapy,A,4/4/2025,4/12/2025,8.0,90876.41,No
+P1158,Male,64.0,Orthopedics,MRI Scan,A,6/1/2025,6/13/2025,12.0,62007.78,Yes
+P1159,Female,66.0,Orthopedics,Angioplasty,A,6/5/2025,6/17/2025,12.0,22670.37,No
+P1160,Male,47.0,Cardiology,MRI Scan,A,7/11/2025,7/27/2025,16.0,56707.56,No
+P1161,Male,63.0,General Surgery,Appendectomy,A,5/1/2025,5/6/2025,5.0,39948.73,No
+P1162,Female,79.0,Neurology,Angioplasty,B,6/11/2025,6/24/2025,13.0,82617.85,No
+P1163,Female,69.0,Oncology,Appendectomy,B,3/3/2025,3/21/2025,18.0,76137.64,No
+P1164,Female,22.0,Cardiology,Chemotherapy,B,7/17/2025,7/26/2025,9.0,99468.48,No
+P1165,Male,29.0,Cardiology,Angioplasty,B,5/9/2025,5/17/2025,8.0,62370.99,No
+P1166,Female,33.0,Oncology,Appendectomy,A,2/14/2025,2/24/2025,10.0,23689.49,No
+P1167,Male,43.0,Neurology,Chemotherapy,A,6/9/2025,6/19/2025,10.0,15974.07,No
+P1168,Male,43.0,Cardiology,MRI Scan,A,2/11/2025,2/17/2025,6.0,63399.38,No
+P1169,Female,65.0,Cardiology,Chemotherapy,A,5/10/2025,5/22/2025,12.0,83513.51,Yes
+P1170,Female,38.0,General Surgery,Knee Replacement,A,5/11/2025,5/22/2025,11.0,93831.89,No
+P1171,Male,56.0,Neurology,Chemotherapy,B,7/27/2025,8/1/2025,5.0,45190.92,No
+P1172,Male,53.0,Cardiology,Chemotherapy,A,7/11/2025,7/20/2025,9.0,54636.61,No
+P1173,Female,50.0,Neurology,Knee Replacement,B,7/17/2025,8/2/2025,16.0,97404.11,No
+P1174,Female,79.0,Oncology,Appendectomy,B,6/16/2025,6/26/2025,10.0,97208.92,No
+P1175,Female,47.0,Orthopedics,Appendectomy,B,2/19/2025,2/27/2025,8.0,97009.1,No
+P1176,Male,54.0,Cardiology,Chemotherapy,B,7/12/2025,7/18/2025,6.0,79525.75,No
+P1177,Male,40.0,General Surgery,Knee Replacement,A,5/3/2025,5/20/2025,17.0,87745.88,No
+P1178,Male,75.0,Oncology,Knee Replacement,B,5/11/2025,5/29/2025,18.0,84412.97,No
+P1179,Male,27.0,Neurology,MRI Scan,B,5/8/2025,5/16/2025,8.0,93761.35,No
+P1180,Male,71.0,Oncology,Appendectomy,B,6/25/2025,6/30/2025,5.0,82369.89,No
+P1181,Male,22.0,Cardiology,Angioplasty,A,5/23/2025,6/3/2025,11.0,39276.03,Yes
+P1182,Female,53.0,Neurology,Appendectomy,A,3/22/2025,3/28/2025,6.0,82512.63,No
+P1183,Male,51.0,Orthopedics,Appendectomy,A,3/12/2025,3/29/2025,17.0,81780.05,No
+P1184,Male,69.0,Oncology,MRI Scan,B,5/4/2025,5/10/2025,6.0,38547.68,No
+P1185,Male,48.0,Cardiology,Angioplasty,B,2/5/2025,2/18/2025,13.0,67675.4,No
+P1186,Female,27.0,General Surgery,MRI Scan,A,3/26/2025,4/4/2025,9.0,10622.99,Yes
+P1187,Male,75.0,Neurology,Angioplasty,B,4/22/2025,4/28/2025,6.0,39524.33,No
+P1188,Male,36.0,Oncology,Chemotherapy,A,5/1/2025,5/16/2025,15.0,42641.65,Yes
+P1189,Female,75.0,Oncology,Angioplasty,A,2/2/2025,2/15/2025,13.0,31703.46,Yes
+P1190,Male,49.0,Orthopedics,MRI Scan,B,2/10/2025,2/23/2025,13.0,67735.4,No
+P1191,Male,18.0,Orthopedics,Appendectomy,B,6/25/2025,6/30/2025,5.0,24193.81,No
+P1192,Male,73.0,General Surgery,Angioplasty,B,7/6/2025,7/21/2025,15.0,60124.49,No
+P1193,Male,22.0,General Surgery,Angioplasty,B,5/29/2025,6/5/2025,7.0,31261.71,No
+P1194,Male,62.0,Cardiology,Knee Replacement,A,5/2/2025,5/10/2025,8.0,52366.58,No
+P1195,Female,21.0,Cardiology,Appendectomy,A,4/9/2025,4/27/2025,18.0,73362.67,No
+P1196,Female,33.0,General Surgery,Chemotherapy,A,7/11/2025,7/22/2025,11.0,51416.95,Yes
+P1197,Female,41.0,General Surgery,MRI Scan,A,6/27/2025,7/11/2025,14.0,55445.6,No
+P1198,Male,33.0,Neurology,Chemotherapy,A,3/28/2025,4/5/2025,8.0,11448.8,No
+P1199,Male,72.0,Orthopedics,Appendectomy,B,6/9/2025,6/15/2025,6.0,38838.31,No
+P1200,Male,19.0,Cardiology,Angioplasty,A,6/10/2025,6/21/2025,11.0,57230.08,No
+P1201,Female,66.0,Orthopedics,Angioplasty,A,7/12/2025,7/22/2025,10.0,36552.93,Yes
+P1202,Male,45.0,Orthopedics,Appendectomy,A,5/25/2025,6/1/2025,7.0,45584.25,No
+P1203,Male,49.0,General Surgery,Angioplasty,B,5/25/2025,6/4/2025,10.0,21191.53,No
+P1204,Female,44.0,Neurology,Angioplasty,B,3/7/2025,3/22/2025,15.0,28326.38,No
+P1205,Male,37.0,Oncology,Angioplasty,B,7/20/2025,8/8/2025,19.0,45166.21,No
+P1206,Female,41.0,Neurology,MRI Scan,B,7/22/2025,8/1/2025,10.0,74051.64,Yes
+P1207,Female,29.0,Neurology,MRI Scan,A,4/1/2025,4/17/2025,16.0,47891.54,No
+P1208,Female,67.0,Orthopedics,Knee Replacement,A,7/15/2025,7/24/2025,9.0,27246.71,Yes
+P1209,Male,52.0,Neurology,Chemotherapy,B,5/22/2025,5/30/2025,8.0,34793.34,No
+P1210,Male,77.0,Cardiology,Appendectomy,B,3/30/2025,4/13/2025,14.0,85973.27,No
+P1211,Male,50.0,Orthopedics,Appendectomy,A,7/24/2025,8/9/2025,16.0,14472.9,No
+P1212,Male,50.0,Cardiology,Appendectomy,A,5/15/2025,6/3/2025,19.0,96214.89,No
+P1213,Male,78.0,Oncology,Knee Replacement,B,2/10/2025,2/15/2025,5.0,30232.29,No
+P1214,Male,68.0,Orthopedics,MRI Scan,B,2/12/2025,2/26/2025,14.0,31220.44,No
+P1215,Male,60.0,Oncology,Knee Replacement,B,2/6/2025,2/16/2025,10.0,42744.44,No
+P1216,Female,54.0,Orthopedics,Appendectomy,B,7/3/2025,7/9/2025,6.0,18336.95,No
+P1217,Male,29.0,General Surgery,Chemotherapy,A,7/6/2025,7/23/2025,17.0,31416.13,No
+P1218,Female,20.0,Neurology,Angioplasty,A,3/28/2025,4/4/2025,7.0,32579.92,No
+P1219,Male,18.0,General Surgery,MRI Scan,A,5/31/2025,6/18/2025,18.0,29159.63,No
+P1220,Male,50.0,Oncology,MRI Scan,B,3/15/2025,3/27/2025,12.0,79725.43,No
+P1221,Male,57.0,Neurology,Knee Replacement,B,4/6/2025,4/20/2025,14.0,30468.01,No
+P1222,Female,27.0,Orthopedics,MRI Scan,A,5/2/2025,5/20/2025,18.0,24928.72,No
+P1223,Female,60.0,Neurology,Appendectomy,A,3/22/2025,4/9/2025,18.0,59468.84,No
+P1224,Female,61.0,Cardiology,Appendectomy,A,3/30/2025,4/9/2025,10.0,78381.08,Yes
+P1225,Female,46.0,Neurology,Knee Replacement,A,7/4/2025,7/11/2025,7.0,57002.29,No
+P1226,Male,30.0,Cardiology,Appendectomy,B,7/22/2025,8/2/2025,11.0,17140.32,No
+P1227,Female,29.0,Neurology,Chemotherapy,A,5/2/2025,5/10/2025,8.0,47327.57,Yes
+P1228,Male,48.0,Cardiology,Knee Replacement,A,4/16/2025,5/4/2025,18.0,10184.2,No
+P1229,Male,63.0,Oncology,Chemotherapy,A,7/17/2025,7/30/2025,13.0,95378.06,No
+P1230,Female,19.0,General Surgery,Angioplasty,A,7/23/2025,8/11/2025,19.0,81422.98,Yes
+P1231,Female,78.0,Orthopedics,Chemotherapy,A,3/18/2025,3/27/2025,9.0,77153.58,No
+P1232,Female,68.0,Neurology,Angioplasty,A,5/27/2025,6/3/2025,7.0,96771.23,No
+P1233,Female,67.0,General Surgery,Angioplasty,A,2/4/2025,2/10/2025,6.0,95845.61,No
+P1234,Female,52.0,Orthopedics,Chemotherapy,B,3/23/2025,4/7/2025,15.0,87746.92,No
+P1235,Female,40.0,Orthopedics,Knee Replacement,B,4/17/2025,4/23/2025,6.0,35750.27,No
+P1236,Female,34.0,Cardiology,Appendectomy,B,6/18/2025,6/25/2025,7.0,17272.15,Yes
+P1237,Female,43.0,Oncology,Appendectomy,B,5/26/2025,6/1/2025,6.0,74122.93,No
+P1238,Male,25.0,Oncology,Angioplasty,A,2/19/2025,3/9/2025,18.0,84089.47,Yes
+P1239,Female,46.0,General Surgery,Angioplasty,B,3/15/2025,3/23/2025,8.0,83725.25,No
+P1240,Female,43.0,Oncology,Knee Replacement,B,5/6/2025,5/12/2025,6.0,97543.16,Yes
+P1241,Male,27.0,Neurology,MRI Scan,A,7/20/2025,8/3/2025,14.0,73406.69,No
+P1242,Female,43.0,Oncology,Chemotherapy,A,2/13/2025,2/26/2025,13.0,54752.08,Yes
+P1243,Male,79.0,General Surgery,Angioplasty,B,4/29/2025,5/5/2025,6.0,58323.22,No
+P1244,Male,51.0,Oncology,Appendectomy,B,2/6/2025,2/19/2025,13.0,16643.51,No
+P1245,Female,68.0,Neurology,Knee Replacement,A,5/30/2025,6/16/2025,17.0,45958.44,No
+P1246,Male,58.0,Cardiology,Chemotherapy,B,6/11/2025,6/21/2025,10.0,54485.38,No
+P1247,Male,24.0,General Surgery,Knee Replacement,A,5/24/2025,5/29/2025,5.0,42347.5,No
+P1248,Male,21.0,Cardiology,Chemotherapy,A,2/17/2025,2/25/2025,8.0,90057.6,No
+P1249,Male,75.0,Cardiology,Chemotherapy,A,6/19/2025,7/8/2025,19.0,55041.16,No
+P1250,Female,70.0,Cardiology,Angioplasty,A,2/12/2025,3/2/2025,18.0,55793.0,Yes
+P1251,Male,67.0,Orthopedics,Knee Replacement,B,7/20/2025,7/25/2025,5.0,22257.31,No
+P1252,Female,62.0,Orthopedics,Knee Replacement,A,6/24/2025,7/12/2025,18.0,90605.19,No
+P1253,Male,28.0,Cardiology,Appendectomy,A,3/23/2025,4/2/2025,10.0,15239.21,No
+P1254,Male,46.0,General Surgery,Appendectomy,B,7/19/2025,8/6/2025,18.0,43827.37,No
+P1255,Male,73.0,Neurology,Angioplasty,A,7/13/2025,7/30/2025,17.0,38932.88,No
+P1256,Male,53.0,Neurology,Angioplasty,B,6/4/2025,6/12/2025,8.0,61651.48,No
+P1257,Female,42.0,Oncology,MRI Scan,B,2/14/2025,2/21/2025,7.0,86248.61,No
+P1258,Female,38.0,General Surgery,Appendectomy,B,5/20/2025,5/27/2025,7.0,18821.86,Yes
+P1259,Male,78.0,Orthopedics,Chemotherapy,A,4/25/2025,5/8/2025,13.0,89477.96,Yes
+P1260,Male,74.0,Cardiology,Knee Replacement,B,2/9/2025,2/19/2025,10.0,87225.39,No
+P1261,Female,53.0,Oncology,Angioplasty,B,6/9/2025,6/22/2025,13.0,22222.69,No
+P1262,Male,27.0,Neurology,Knee Replacement,A,6/14/2025,7/1/2025,17.0,73334.88,No
+P1263,Male,54.0,Orthopedics,Knee Replacement,B,6/16/2025,6/25/2025,9.0,95855.06,No
+P1264,Male,26.0,Orthopedics,MRI Scan,B,5/29/2025,6/4/2025,6.0,45761.01,Yes
+P1265,Female,41.0,Cardiology,Appendectomy,B,2/28/2025,3/12/2025,12.0,45426.89,No
+P1266,Female,52.0,Neurology,Angioplasty,B,7/22/2025,7/31/2025,9.0,29764.76,No
+P1267,Female,66.0,General Surgery,Knee Replacement,B,2/28/2025,3/6/2025,6.0,16576.4,No
+P1268,Male,52.0,Orthopedics,Angioplasty,A,7/5/2025,7/13/2025,8.0,50502.42,No
+P1269,Male,65.0,Cardiology,Chemotherapy,B,1/29/2025,2/11/2025,13.0,69591.76,No
+P1270,Female,53.0,General Surgery,MRI Scan,B,2/7/2025,2/26/2025,19.0,54771.96,No
+P1271,Female,35.0,Neurology,Chemotherapy,A,5/22/2025,5/30/2025,8.0,68594.67,No
+P1272,Female,66.0,Orthopedics,Angioplasty,A,7/25/2025,8/11/2025,17.0,46515.69,No
+P1273,Female,56.0,General Surgery,Angioplasty,A,3/4/2025,3/20/2025,16.0,14783.44,No
+P1274,Male,49.0,General Surgery,Appendectomy,B,6/12/2025,6/28/2025,16.0,86774.97,No
+P1275,Female,41.0,General Surgery,Knee Replacement,A,2/1/2025,2/17/2025,16.0,49540.52,No
+P1276,Male,40.0,Orthopedics,Knee Replacement,B,3/6/2025,3/23/2025,17.0,71374.47,No
+P1277,Female,79.0,Orthopedics,Chemotherapy,B,3/21/2025,4/9/2025,19.0,85984.54,No
+P1278,Male,49.0,Oncology,MRI Scan,A,3/16/2025,4/3/2025,18.0,45364.83,No
+P1279,Female,54.0,Neurology,Knee Replacement,A,6/30/2025,7/8/2025,8.0,83848.74,No
+P1280,Female,29.0,Cardiology,Appendectomy,B,6/16/2025,6/22/2025,6.0,36247.45,No
+P1281,Female,66.0,General Surgery,Chemotherapy,A,2/26/2025,3/15/2025,17.0,90405.95,No
+P1282,Female,72.0,Oncology,Chemotherapy,B,3/14/2025,3/30/2025,16.0,52455.78,Yes
+P1283,Male,30.0,Cardiology,Appendectomy,A,5/5/2025,5/24/2025,19.0,40688.6,No
+P1284,Female,40.0,Oncology,MRI Scan,A,5/20/2025,5/30/2025,10.0,66869.46,No
+P1285,Male,42.0,Orthopedics,Appendectomy,A,7/20/2025,8/6/2025,17.0,47763.77,No
+P1286,Male,52.0,General Surgery,MRI Scan,B,5/18/2025,6/2/2025,15.0,66943.68,No
+P1287,Male,58.0,Cardiology,Appendectomy,A,7/17/2025,8/4/2025,18.0,11838.09,No
+P1288,Male,47.0,Cardiology,Appendectomy,B,7/18/2025,7/24/2025,6.0,50456.66,No
+P1289,Female,34.0,Cardiology,Angioplasty,B,6/15/2025,7/1/2025,16.0,34481.5,Yes
+P1290,Male,66.0,Cardiology,Chemotherapy,B,6/11/2025,6/22/2025,11.0,40221.43,No
+P1291,Male,79.0,Cardiology,Appendectomy,B,2/15/2025,2/22/2025,7.0,39818.25,No
+P1292,Male,37.0,Oncology,Appendectomy,A,6/18/2025,7/7/2025,19.0,18911.82,No
+P1293,Female,65.0,General Surgery,Knee Replacement,B,3/17/2025,3/24/2025,7.0,27396.02,Yes
+P1294,Female,42.0,Orthopedics,Chemotherapy,B,5/11/2025,5/20/2025,9.0,52611.52,No
+P1295,Female,39.0,Orthopedics,Knee Replacement,A,4/10/2025,4/17/2025,7.0,50127.03,No
+P1296,Female,30.0,Orthopedics,Chemotherapy,B,4/3/2025,4/9/2025,6.0,21509.71,No
+P1297,Male,76.0,Orthopedics,Knee Replacement,A,5/29/2025,6/12/2025,14.0,50275.35,No
+P1298,Male,36.0,Oncology,Appendectomy,B,5/25/2025,6/7/2025,13.0,87145.75,No
+P1299,Female,66.0,Neurology,Appendectomy,A,2/25/2025,3/3/2025,6.0,97765.57,No
+P1300,Male,53.0,General Surgery,Angioplasty,B,3/29/2025,4/16/2025,18.0,32322.69,No
+P1301,Male,29.0,Cardiology,Knee Replacement,A,4/7/2025,4/22/2025,15.0,23748.66,No
+P1302,Male,78.0,Neurology,MRI Scan,B,7/20/2025,7/26/2025,6.0,15667.39,No
+P1303,Female,58.0,Orthopedics,Angioplasty,B,3/24/2025,4/10/2025,17.0,19222.71,No
+P1304,Female,36.0,Neurology,Knee Replacement,A,4/6/2025,4/25/2025,19.0,59064.83,No
+P1305,Male,29.0,General Surgery,Knee Replacement,A,2/28/2025,3/12/2025,12.0,47714.89,Yes
+P1306,Female,26.0,Cardiology,Angioplasty,A,5/16/2025,6/4/2025,19.0,24940.9,No
+P1307,Female,24.0,Cardiology,Appendectomy,A,5/13/2025,5/26/2025,13.0,95389.14,No
+P1308,Female,45.0,General Surgery,Knee Replacement,B,2/22/2025,3/5/2025,11.0,92153.89,No
+P1309,Female,31.0,General Surgery,Appendectomy,B,6/20/2025,6/27/2025,7.0,76627.44,No
+P1310,Female,48.0,Orthopedics,Angioplasty,A,3/2/2025,3/15/2025,13.0,80281.14,No
+P1311,Male,69.0,Cardiology,Appendectomy,B,6/13/2025,6/20/2025,7.0,87430.72,No
+P1312,Female,36.0,Neurology,Chemotherapy,A,4/9/2025,4/18/2025,9.0,96019.02,No
+P1313,Male,75.0,Oncology,MRI Scan,A,4/25/2025,5/8/2025,13.0,97404.79,No
+P1314,Male,64.0,Oncology,Knee Replacement,B,6/29/2025,7/15/2025,16.0,22702.14,No
+P1315,Female,33.0,General Surgery,MRI Scan,B,2/13/2025,3/3/2025,18.0,59268.32,No
+P1316,Male,70.0,Orthopedics,Appendectomy,B,2/18/2025,3/8/2025,18.0,55919.1,No
+P1317,Male,22.0,Oncology,Knee Replacement,B,5/26/2025,6/2/2025,7.0,24153.55,No
+P1318,Male,52.0,Cardiology,Appendectomy,B,5/24/2025,6/4/2025,11.0,39782.12,No
+P1319,Female,29.0,General Surgery,Chemotherapy,B,4/19/2025,5/5/2025,16.0,42986.61,Yes
+P1320,Female,42.0,Neurology,Angioplasty,B,3/3/2025,3/8/2025,5.0,84869.44,No
+P1321,Male,69.0,General Surgery,Knee Replacement,A,3/22/2025,3/30/2025,8.0,94482.25,No
+P1322,Female,76.0,Neurology,Chemotherapy,A,2/5/2025,2/13/2025,8.0,64585.09,No
+P1323,Female,38.0,General Surgery,Chemotherapy,A,2/6/2025,2/17/2025,11.0,63652.34,No
+P1324,Female,53.0,General Surgery,Knee Replacement,A,3/18/2025,3/30/2025,12.0,41900.37,No
+P1325,Female,70.0,General Surgery,Appendectomy,A,3/28/2025,4/2/2025,5.0,57016.67,No
+P1326,Male,40.0,Neurology,Chemotherapy,B,4/17/2025,4/26/2025,9.0,85377.93,No
+P1327,Male,33.0,Neurology,MRI Scan,A,4/27/2025,5/8/2025,11.0,15708.03,No
+P1328,Female,74.0,General Surgery,Chemotherapy,A,4/25/2025,5/11/2025,16.0,11981.88,No
+P1329,Female,56.0,Oncology,Appendectomy,A,3/18/2025,3/26/2025,8.0,11045.15,Yes
+P1330,Male,62.0,Orthopedics,Appendectomy,A,5/20/2025,6/6/2025,17.0,35058.6,No
+P1331,Male,70.0,Orthopedics,MRI Scan,A,4/26/2025,5/4/2025,8.0,78773.27,No
+P1332,Female,59.0,Orthopedics,Chemotherapy,A,6/16/2025,6/24/2025,8.0,85973.38,Yes
+P1333,Male,75.0,Neurology,Appendectomy,A,7/24/2025,8/9/2025,16.0,70993.71,Yes
+P1334,Female,56.0,Neurology,Knee Replacement,B,3/26/2025,4/5/2025,10.0,28732.78,No
+P1335,Female,31.0,Oncology,Angioplasty,B,2/5/2025,2/16/2025,11.0,47326.76,No
+P1336,Male,48.0,Orthopedics,Angioplasty,A,2/2/2025,2/8/2025,6.0,63083.29,No
+P1337,Male,75.0,Orthopedics,Angioplasty,B,5/14/2025,6/2/2025,19.0,60230.69,No
+P1338,Female,22.0,General Surgery,Chemotherapy,B,2/27/2025,3/8/2025,9.0,89624.29,No
+P1339,Female,52.0,Neurology,MRI Scan,B,7/26/2025,8/3/2025,8.0,15645.82,No
+P1340,Male,40.0,Orthopedics,Appendectomy,B,2/9/2025,2/28/2025,19.0,26014.43,No
+P1341,Female,46.0,Oncology,Knee Replacement,A,6/4/2025,6/22/2025,18.0,95592.16,No
+P1342,Male,60.0,Oncology,Knee Replacement,B,6/11/2025,6/28/2025,17.0,50730.53,No
+P1343,Female,28.0,Orthopedics,Chemotherapy,B,5/14/2025,5/21/2025,7.0,20822.58,No
+P1344,Male,35.0,Neurology,Angioplasty,B,3/24/2025,4/4/2025,11.0,29906.9,No
+P1345,Male,64.0,Oncology,Chemotherapy,A,3/27/2025,4/11/2025,15.0,47639.55,Yes
+P1346,Male,29.0,General Surgery,MRI Scan,A,5/15/2025,5/31/2025,16.0,38437.05,No
+P1347,Female,26.0,Oncology,MRI Scan,A,5/1/2025,5/11/2025,10.0,77189.81,No
+P1348,Female,27.0,Cardiology,Appendectomy,A,2/18/2025,3/8/2025,18.0,51735.17,No
+P1349,Male,75.0,Cardiology,Appendectomy,A,2/18/2025,3/1/2025,11.0,16095.84,Yes
+P1350,Female,61.0,Neurology,MRI Scan,A,4/16/2025,4/25/2025,9.0,79360.83,Yes
+P1351,Male,34.0,Orthopedics,MRI Scan,A,5/11/2025,5/28/2025,17.0,36530.06,No
+P1352,Male,78.0,Neurology,MRI Scan,B,7/7/2025,7/17/2025,10.0,73220.19,No
+P1353,Female,55.0,Neurology,Chemotherapy,B,3/14/2025,3/23/2025,9.0,54768.81,No
+P1354,Female,24.0,Neurology,MRI Scan,B,4/4/2025,4/22/2025,18.0,18571.3,No
+P1355,Male,63.0,Neurology,Knee Replacement,A,5/13/2025,5/24/2025,11.0,77352.58,No
+P1356,Female,30.0,General Surgery,Angioplasty,A,6/15/2025,6/21/2025,6.0,88263.73,No
+P1357,Female,57.0,General Surgery,MRI Scan,A,6/24/2025,7/12/2025,18.0,90526.48,No
+P1358,Male,59.0,Oncology,Angioplasty,A,6/28/2025,7/13/2025,15.0,92277.58,No
+P1359,Male,26.0,Cardiology,Chemotherapy,A,3/19/2025,3/28/2025,9.0,82232.19,Yes
+P1360,Female,67.0,Neurology,Angioplasty,B,5/16/2025,5/26/2025,10.0,38532.3,Yes
+P1361,Male,44.0,Oncology,Chemotherapy,B,4/9/2025,4/19/2025,10.0,66419.63,No
+P1362,Male,75.0,Cardiology,Knee Replacement,A,7/20/2025,8/8/2025,19.0,78586.76,No
+P1363,Female,19.0,Orthopedics,Chemotherapy,A,4/2/2025,4/11/2025,9.0,45410.24,No
+P1364,Male,22.0,General Surgery,Chemotherapy,A,5/19/2025,6/2/2025,14.0,88318.57,No
+P1365,Male,46.0,Cardiology,Appendectomy,A,7/15/2025,7/26/2025,11.0,18542.87,No
+P1366,Female,54.0,Orthopedics,MRI Scan,B,4/30/2025,5/14/2025,14.0,31572.16,No
+P1367,Female,55.0,Cardiology,MRI Scan,A,3/9/2025,3/21/2025,12.0,16036.5,No
+P1368,Male,36.0,General Surgery,Knee Replacement,A,6/16/2025,6/27/2025,11.0,77259.9,No
+P1369,Male,25.0,General Surgery,Knee Replacement,A,7/21/2025,7/30/2025,9.0,23640.34,No
+P1370,Female,65.0,Oncology,MRI Scan,A,2/11/2025,2/16/2025,5.0,65734.9,No
+P1371,Female,62.0,Neurology,Appendectomy,B,2/22/2025,3/11/2025,17.0,73732.08,No
+P1372,Female,18.0,Cardiology,MRI Scan,A,4/22/2025,5/1/2025,9.0,55359.22,Yes
+P1373,Female,39.0,Cardiology,Appendectomy,A,4/9/2025,4/23/2025,14.0,27740.75,No
+P1374,Male,69.0,Orthopedics,Knee Replacement,B,3/10/2025,3/16/2025,6.0,47930.1,No
+P1375,Female,34.0,General Surgery,Angioplasty,B,1/29/2025,2/15/2025,17.0,98639.52,No
+P1376,Female,24.0,Cardiology,Knee Replacement,B,3/28/2025,4/6/2025,9.0,78609.94,No
+P1377,Male,42.0,General Surgery,Knee Replacement,A,7/18/2025,7/27/2025,9.0,21152.09,No
+P1378,Female,62.0,Cardiology,Chemotherapy,A,6/2/2025,6/8/2025,6.0,83861.45,No
+P1379,Male,21.0,Oncology,Chemotherapy,B,6/15/2025,6/24/2025,9.0,77985.97,No
+P1380,Female,53.0,Neurology,Chemotherapy,B,5/12/2025,5/29/2025,17.0,31673.31,Yes
+P1381,Female,23.0,Cardiology,Chemotherapy,B,2/1/2025,2/9/2025,8.0,33802.01,Yes
+P1382,Female,77.0,General Surgery,Appendectomy,B,4/3/2025,4/8/2025,5.0,90447.2,No
+P1383,Male,48.0,Oncology,MRI Scan,B,7/10/2025,7/17/2025,7.0,38110.17,No
+P1384,Male,36.0,Cardiology,Angioplasty,B,6/11/2025,6/16/2025,5.0,96729.61,Yes
+P1385,Female,78.0,Orthopedics,Knee Replacement,A,3/5/2025,3/21/2025,16.0,47366.0,No
+P1386,Male,61.0,Neurology,Appendectomy,A,7/22/2025,8/6/2025,15.0,97905.06,No
+P1387,Male,71.0,Cardiology,Angioplasty,A,2/14/2025,3/5/2025,19.0,21309.77,No
+P1388,Male,56.0,Oncology,Appendectomy,B,3/10/2025,3/19/2025,9.0,55450.83,No
+P1389,Male,44.0,Orthopedics,Appendectomy,B,3/26/2025,4/3/2025,8.0,53253.01,No
+P1390,Male,27.0,Oncology,Knee Replacement,B,3/23/2025,4/3/2025,11.0,30723.04,No
+P1391,Male,43.0,Oncology,MRI Scan,B,6/30/2025,7/9/2025,9.0,63093.2,No
+P1392,Female,36.0,Orthopedics,Chemotherapy,B,7/11/2025,7/25/2025,14.0,61907.77,Yes
+P1393,Female,56.0,Oncology,MRI Scan,B,3/12/2025,3/30/2025,18.0,95570.59,No
+P1394,Male,79.0,Orthopedics,Knee Replacement,A,4/18/2025,4/26/2025,8.0,63309.03,No
+P1395,Female,20.0,Cardiology,Knee Replacement,A,2/17/2025,2/23/2025,6.0,28107.29,No
+P1396,Female,62.0,Orthopedics,Knee Replacement,B,6/15/2025,6/23/2025,8.0,28481.35,No
+P1397,Female,30.0,Orthopedics,Angioplasty,A,3/4/2025,3/20/2025,16.0,97015.05,Yes
+P1398,Female,67.0,Neurology,MRI Scan,B,5/3/2025,5/9/2025,6.0,10432.85,No
+P1399,Male,45.0,Orthopedics,MRI Scan,A,2/21/2025,3/5/2025,12.0,98045.18,No
+P1400,Female,79.0,Orthopedics,Appendectomy,B,2/17/2025,2/24/2025,7.0,27095.0,No
+P1401,Female,75.0,Cardiology,Appendectomy,B,3/7/2025,3/20/2025,13.0,44197.0,No
+P1402,Male,37.0,Neurology,Appendectomy,A,6/12/2025,6/29/2025,17.0,76638.83,Yes
+P1403,Male,45.0,General Surgery,Knee Replacement,A,6/8/2025,6/16/2025,8.0,89298.85,No
+P1404,Female,25.0,Cardiology,MRI Scan,B,4/21/2025,5/8/2025,17.0,39210.75,Yes
+P1405,Female,78.0,Cardiology,Knee Replacement,B,5/12/2025,5/22/2025,10.0,62391.13,No
+P1406,Female,58.0,General Surgery,Angioplasty,A,7/18/2025,8/1/2025,14.0,66399.19,No
+P1407,Female,56.0,Orthopedics,Appendectomy,A,6/1/2025,6/10/2025,9.0,32391.84,No
+P1408,Female,18.0,Oncology,Knee Replacement,B,2/23/2025,3/9/2025,14.0,50689.33,No
+P1409,Female,20.0,Neurology,Knee Replacement,A,3/25/2025,4/11/2025,17.0,32669.77,Yes
+P1410,Male,30.0,Oncology,Angioplasty,B,5/23/2025,5/28/2025,5.0,39134.87,Yes
+P1411,Female,45.0,General Surgery,Chemotherapy,B,7/27/2025,8/9/2025,13.0,30877.65,No
+P1412,Female,79.0,Cardiology,MRI Scan,B,2/18/2025,2/23/2025,5.0,18868.96,No
+P1413,Male,74.0,Cardiology,Chemotherapy,B,4/29/2025,5/11/2025,12.0,28057.39,No
+P1414,Male,77.0,Neurology,Appendectomy,A,6/29/2025,7/12/2025,13.0,71165.82,No
+P1415,Male,66.0,Cardiology,Knee Replacement,A,6/30/2025,7/13/2025,13.0,14107.75,Yes
+P1416,Male,42.0,Cardiology,Angioplasty,A,6/4/2025,6/9/2025,5.0,51639.83,Yes
+P1417,Female,73.0,Neurology,Angioplasty,A,2/24/2025,3/2/2025,6.0,77123.53,Yes
+P1418,Female,50.0,Neurology,MRI Scan,A,2/7/2025,2/23/2025,16.0,41004.99,No
+P1419,Female,55.0,General Surgery,Chemotherapy,A,7/6/2025,7/23/2025,17.0,21544.7,Yes
+P1420,Female,70.0,Cardiology,MRI Scan,A,6/4/2025,6/9/2025,5.0,36619.92,No
+P1421,Female,23.0,Cardiology,Knee Replacement,B,7/20/2025,8/3/2025,14.0,43154.43,No
+P1422,Female,75.0,General Surgery,MRI Scan,A,5/15/2025,5/21/2025,6.0,20406.48,No
+P1423,Male,61.0,Orthopedics,Angioplasty,A,7/15/2025,7/29/2025,14.0,78769.52,No
+P1424,Female,62.0,Orthopedics,Angioplasty,B,2/2/2025,2/18/2025,16.0,36840.54,No
+P1425,Male,49.0,Orthopedics,Appendectomy,A,6/6/2025,6/18/2025,12.0,56939.41,No
+P1426,Male,62.0,General Surgery,Appendectomy,A,7/12/2025,7/21/2025,9.0,84405.04,No
+P1427,Female,78.0,Cardiology,Knee Replacement,B,3/28/2025,4/13/2025,16.0,48502.78,No
+P1428,Male,64.0,General Surgery,Chemotherapy,A,2/2/2025,2/17/2025,15.0,99897.54,Yes
+P1429,Female,38.0,General Surgery,MRI Scan,A,2/21/2025,3/4/2025,11.0,66610.63,No
+P1430,Male,33.0,Orthopedics,Knee Replacement,A,6/27/2025,7/3/2025,6.0,70036.37,No
+P1431,Female,71.0,Oncology,Appendectomy,B,3/28/2025,4/9/2025,12.0,42784.52,No
+P1432,Male,38.0,Cardiology,MRI Scan,A,5/8/2025,5/23/2025,15.0,77810.56,No
+P1433,Female,28.0,Orthopedics,Appendectomy,A,3/5/2025,3/15/2025,10.0,59597.79,No
+P1434,Female,77.0,Oncology,MRI Scan,B,7/8/2025,7/20/2025,12.0,85527.24,No
+P1435,Female,54.0,Oncology,Chemotherapy,A,6/18/2025,6/23/2025,5.0,49333.44,No
+P1436,Female,53.0,Neurology,Knee Replacement,B,7/10/2025,7/29/2025,19.0,52873.08,No
+P1437,Female,52.0,Cardiology,MRI Scan,B,2/18/2025,2/23/2025,5.0,25480.32,Yes
+P1438,Male,36.0,Oncology,Angioplasty,A,6/10/2025,6/26/2025,16.0,87385.41,No
+P1439,Male,37.0,Orthopedics,Angioplasty,B,5/28/2025,6/8/2025,11.0,25376.62,Yes
+P1440,Male,74.0,Neurology,MRI Scan,B,6/20/2025,7/2/2025,12.0,37233.08,No
+P1441,Female,35.0,Cardiology,MRI Scan,A,7/2/2025,7/19/2025,17.0,99843.52,No
+P1442,Male,64.0,General Surgery,MRI Scan,B,7/7/2025,7/14/2025,7.0,19175.14,No
+P1443,Female,58.0,Orthopedics,Angioplasty,B,5/28/2025,6/6/2025,9.0,81489.57,No
+P1444,Female,66.0,Oncology,Angioplasty,A,6/27/2025,7/13/2025,16.0,23253.27,No
+P1445,Male,31.0,Oncology,MRI Scan,A,4/8/2025,4/13/2025,5.0,21165.69,No
+P1446,Male,32.0,Orthopedics,Appendectomy,A,5/15/2025,5/26/2025,11.0,73283.85,Yes
+P1447,Female,48.0,Oncology,Appendectomy,B,2/5/2025,2/14/2025,9.0,78215.25,No
+P1448,Male,18.0,Neurology,Chemotherapy,A,5/30/2025,6/11/2025,12.0,60255.62,Yes
+P1449,Female,70.0,Cardiology,Knee Replacement,B,4/9/2025,4/26/2025,17.0,41178.01,No
+P1450,Female,71.0,Neurology,Appendectomy,B,2/4/2025,2/16/2025,12.0,82426.51,No
+P1451,Female,71.0,Oncology,Angioplasty,B,3/8/2025,3/21/2025,13.0,12232.13,No
+P1452,Female,20.0,General Surgery,Appendectomy,B,6/12/2025,6/23/2025,11.0,84605.24,No
+P1453,Female,33.0,Cardiology,Chemotherapy,B,1/31/2025,2/15/2025,15.0,47454.74,No
+P1454,Male,40.0,Cardiology,Chemotherapy,B,7/12/2025,7/17/2025,5.0,41031.64,Yes
+P1455,Male,74.0,Orthopedics,Knee Replacement,B,6/8/2025,6/25/2025,17.0,32990.93,No
+P1456,Female,28.0,Orthopedics,Appendectomy,A,7/8/2025,7/15/2025,7.0,31122.4,No
+P1457,Female,29.0,General Surgery,Angioplasty,A,6/1/2025,6/13/2025,12.0,92148.76,Yes
+P1458,Male,27.0,Cardiology,Angioplasty,B,6/7/2025,6/14/2025,7.0,45006.89,Yes
+P1459,Male,49.0,General Surgery,MRI Scan,B,5/15/2025,5/27/2025,12.0,69932.38,No
+P1460,Female,33.0,Orthopedics,Angioplasty,A,7/26/2025,7/31/2025,5.0,96250.4,No
+P1461,Male,25.0,Orthopedics,Knee Replacement,B,3/23/2025,4/1/2025,9.0,49524.45,No
+P1462,Female,55.0,Cardiology,Knee Replacement,A,6/12/2025,6/20/2025,8.0,32553.39,Yes
+P1463,Male,29.0,Neurology,Angioplasty,A,6/23/2025,7/2/2025,9.0,41860.2,No
+P1464,Female,41.0,Oncology,Angioplasty,A,4/10/2025,4/22/2025,12.0,80485.32,No
+P1465,Male,45.0,Orthopedics,MRI Scan,B,5/26/2025,6/9/2025,14.0,69264.43,No
+P1466,Female,70.0,Orthopedics,Angioplasty,B,7/16/2025,8/4/2025,19.0,84280.24,No
+P1467,Male,25.0,Neurology,MRI Scan,A,3/30/2025,4/17/2025,18.0,91959.67,Yes
+P1468,Male,75.0,Neurology,MRI Scan,A,2/10/2025,2/18/2025,8.0,93073.46,No
+P1469,Female,45.0,General Surgery,Angioplasty,A,4/13/2025,4/28/2025,15.0,43067.77,No
+P1470,Male,53.0,General Surgery,Chemotherapy,A,4/6/2025,4/14/2025,8.0,83459.42,Yes
+P1471,Female,43.0,Oncology,Chemotherapy,A,4/9/2025,4/28/2025,19.0,81220.0,No
+P1472,Male,25.0,Oncology,MRI Scan,B,7/27/2025,8/3/2025,7.0,62787.17,No
+P1473,Female,75.0,Cardiology,Angioplasty,A,4/5/2025,4/16/2025,11.0,18357.31,Yes
+P1474,Male,77.0,General Surgery,Chemotherapy,B,2/26/2025,3/5/2025,7.0,71131.13,Yes
+P1475,Female,67.0,Orthopedics,Angioplasty,A,6/4/2025,6/20/2025,16.0,80263.11,Yes
+P1476,Male,45.0,General Surgery,Angioplasty,B,7/12/2025,7/19/2025,7.0,78665.0,No
+P1477,Female,45.0,Orthopedics,Angioplasty,B,2/22/2025,3/9/2025,15.0,31468.09,No
+P1478,Male,54.0,Neurology,Appendectomy,B,7/26/2025,8/9/2025,14.0,95528.98,No
+P1479,Female,58.0,General Surgery,Angioplasty,B,4/16/2025,4/25/2025,9.0,76309.46,No
+P1480,Female,53.0,Neurology,Appendectomy,B,3/16/2025,3/25/2025,9.0,66574.42,No
+P1481,Female,44.0,Oncology,MRI Scan,B,6/19/2025,7/7/2025,18.0,67035.1,No
+P1482,Male,71.0,Oncology,Chemotherapy,A,7/2/2025,7/12/2025,10.0,55782.13,No
+P1483,Female,34.0,Cardiology,Chemotherapy,B,5/25/2025,6/6/2025,12.0,94798.26,No
+P1484,Male,26.0,General Surgery,Chemotherapy,A,6/2/2025,6/16/2025,14.0,70021.68,Yes
+P1485,Female,50.0,Neurology,Chemotherapy,B,7/18/2025,7/28/2025,10.0,24784.25,No
+P1486,Male,70.0,Orthopedics,Chemotherapy,B,6/19/2025,7/8/2025,19.0,21421.45,No
+P1487,Female,37.0,Oncology,Chemotherapy,A,3/31/2025,4/16/2025,16.0,72411.5,No
+P1488,Male,30.0,Oncology,Chemotherapy,B,7/10/2025,7/15/2025,5.0,44931.46,No
+P1489,Male,45.0,Orthopedics,MRI Scan,A,1/30/2025,2/18/2025,19.0,86794.94,No
+P1490,Female,65.0,Neurology,Angioplasty,A,6/12/2025,6/24/2025,12.0,41467.0,No
+P1491,Male,46.0,Neurology,Knee Replacement,A,6/28/2025,7/10/2025,12.0,56878.79,No
+P1492,Male,30.0,General Surgery,Appendectomy,A,3/22/2025,4/4/2025,13.0,39315.81,No
+P1493,Female,63.0,General Surgery,Knee Replacement,B,3/6/2025,3/19/2025,13.0,44838.85,No
+P1494,Male,52.0,Cardiology,Knee Replacement,B,5/19/2025,5/25/2025,6.0,92189.3,No
+P1495,Male,78.0,Oncology,Angioplasty,A,6/2/2025,6/21/2025,19.0,79216.01,No
+P1496,Male,23.0,General Surgery,Angioplasty,B,4/29/2025,5/5/2025,6.0,74005.1,Yes
+P1497,Female,35.0,Neurology,Angioplasty,B,3/17/2025,3/24/2025,7.0,28039.83,No
+P1498,Male,68.0,Orthopedics,Chemotherapy,A,4/7/2025,4/12/2025,5.0,95384.31,No
+P1499,Female,22.0,Neurology,MRI Scan,B,6/1/2025,6/9/2025,8.0,23763.89,No
+,,,,,,,,,,
